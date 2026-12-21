@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio-sable-pi-15.vercel.app/sitemap.xml
+
